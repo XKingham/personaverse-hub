@@ -21,7 +21,8 @@ img { display: block; max-width: 100%; }
 .masthead-inner { min-height: 67px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid #59616c; }
 .wordmark { display: inline-flex; align-items: center; gap: 9px; font-size: 16px; font-weight: 750; white-space: nowrap; }
 .mark { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #e2a998; border-radius: 50%; color: #ffc6b3; font: italic 18px Georgia, serif; }
-.header-link { padding: 12px 0 12px 8px; font-size: 14px; }
+.header-nav { display: flex; align-items: center; gap: clamp(6px, 1.8vw, 22px); }
+.header-link { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0 8px 8px; font-size: 14px; }
 .header-link:hover { text-decoration: underline; text-underline-offset: 5px; }
 
 .intro { background: var(--ink); color: var(--paper); }
@@ -68,6 +69,10 @@ img { display: block; max-width: 100%; }
   .card-arrow { font-size: 16px; }
   .card img { aspect-ratio: 1.55; }
   .card p { font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .masthead-inner { gap: 6px; }
+  .header-link { padding-left: 4px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
